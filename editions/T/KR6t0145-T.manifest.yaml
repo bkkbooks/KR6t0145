@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0145/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0145/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0145_001-T.yaml, hash: 'sha256:d24a34adc53d8a2a442619f1536c7bfcbcfe52d4236e99bb796c24fafdacaec9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0145_001-T.markers.yaml, hash: 'sha256:2504f96a2a4c995968dbbe317bd262e3f8402615fd2569fce5f7d24f70de7cf1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2017
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0145_T_001-0551c16.h.1
+    span:
+    - body
+    - 0
+    - 2017
+  label: 阿字要略觀并大意
+  type: section
+  level: 2
+metadata:
+  title: 阿字要略觀
+  identifiers:
+    krp: KR6t0145
+    canon: T
+    vol: '77'
+    'no': '2439'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0145.xml
+  edition:
+    short: T
+hash: sha256:ee0ed67ce0b2eee90e1e039f89e7e07f1ebb590a7b5c55fece7535e0f2eb8b16

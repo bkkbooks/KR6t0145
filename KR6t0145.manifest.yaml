@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0145/v1
+canonical_location: https://kanripo.org/bkk/KR6t0145/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0145_001.yaml, hash: 'sha256:2af969e3b0cd7499173d2f872cbc71ba2208783bcf6b987730e34cbf78763198'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0145_001.markers.yaml, hash: 'sha256:d5809eba3b095fa948c39edd694fb4139ba4ead4fa90004a258fbb8d983d000d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2017
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0145_T_001-0551c16.h.1
+    span:
+    - body
+    - 0
+    - 2017
+  label: 阿字要略觀并大意
+  type: section
+  level: 2
+metadata:
+  title: 阿字要略觀
+  identifiers:
+    krp: KR6t0145
+    canon: T
+    vol: '77'
+    'no': '2439'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0145.xml
+  edition:
+    short: bkk
+hash: sha256:d5d82f707a9cf8fc0cb7fbe83cf999c1ebdf807e90d83b29956cab0c9d0f6012
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
